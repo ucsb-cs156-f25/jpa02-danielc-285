@@ -41,12 +41,12 @@ public class Developer {
     public static Team getTeam() {
         // TODO: Change this to your team name
         Team team = new Team("f25-14");
-        team.addMember("Catherine");
-        team.addMember("Daniel");
-        team.addMember("Fernando");
-        team.addMember("Keyi");
-        team.addMember("Logan");
-        team.addMember("Pratima");
+        team.addMember("PRATIMA REDDY");
+        team.addMember("DANIEL JUNHYUK");
+        team.addMember("LOGAN CHRISTOPHER");
+        team.addMember("CATHERINE");
+        team.addMember("FERNANDO");
+        team.addMember("KEYI");
         return team;
     }
 }
