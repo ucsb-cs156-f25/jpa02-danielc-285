@@ -2,7 +2,7 @@
 
 * https://github.com/ucsb-cs156-f25/jpa02-danielc-285
 
-Repo: https://ucsb-cs156-f25/jpa02-danielc-285
+Repo: https://github.com/ucsb-cs156-f25/jpa02-danielc-285
 
 * https://jpa02-danielc-285.dokku-14.cs.ucsb.edu
 
